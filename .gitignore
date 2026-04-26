@@ -2,3 +2,5 @@ TODO.txt
 data/
 models/
 backups/
+# model too large to upload to github
+best_models/classifier_37_True_True_True_0.6493.th 
